@@ -1,0 +1,38 @@
+<div class="list-container bg-main" (scroll)="onContainerScroll($event)">
+  <div class="sort-bar">
+    <select (change)="onSortChange($event)">
+      <option value="a-z">A - Z</option>
+      <option value="z-a">Z - A</option>
+      <option value="continent">Continent</option>
+    </select>
+  </div>
+
+  @if (!isContinentView) {
+    <div class="country-grid">
+      @for (country of countries; track country.name) {
+        <div class="country-card" (click)="onCountryClick(country.id)">
+          <img [src]="country.flagUrl" alt="{{ country.name }} flag" class="flag" />
+          <span class="name">{{ country.name }}</span>
+          <span class="arrow">➔</span>
+        </div>
+      }
+    </div>
+  } @else {
+    <div class="continent-grid">
+      @for (group of continents; track group.name) {
+        <div class="continent-block">
+          <h2 class="continent-name">{{ group.name }}</h2>
+          <div class="country-grid">
+            @for (country of group.data; track country.name) {
+              <div class="country-card" (click)="onCountryClick(country.id)">
+                <img [src]="country.flagUrl" alt="{{ country.name }} flag" class="flag" />
+                <span class="name">{{ country.name }}</span>
+                <span class="arrow">➔</span>
+              </div>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  }
+</div>

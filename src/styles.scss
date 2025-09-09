@@ -1,1 +1,43 @@
 /* You can add global styles to this file, and also import other style files */
+// @use './styles/colors' as colors;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background-color: #000000;
+}
+.cta-btn-1 {
+  padding: 10px 20px;
+  border: 1.5px solid #eee;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  background: transparent;
+  color: #eee;
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  &:hover {
+    background: #eee;
+    color: #222;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+}
+
+.bg-main{
+  background: #000000;
+  background: linear-gradient(120deg, rgba(0, 0, 0, 1) 0%, rgba(2, 28, 14, 1) 75%, rgba(20, 0, 0, 1) 100%);
+}

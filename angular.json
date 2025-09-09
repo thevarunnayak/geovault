@@ -27,7 +27,8 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "src/styles/_colors.scss"
             ],
             "server": "src/main.server.ts",
             "outputMode": "server",
@@ -92,5 +93,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "e8cdd451-e1c2-4f2e-aecb-abd99078c640"
   }
 }

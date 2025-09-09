@@ -1,0 +1,35 @@
+// Light theme
+$light-bg: #ffffff;
+$light-text: #000000;
+$light-card-bg: #f5f5f5;
+
+// Dark theme
+$dark-bg: #121212;
+$dark-text: #ffffff;
+$dark-card-bg: #1e1e1e;
+
+// Common colors (same for both)
+$primary: #3b82f6;
+$secondary: #9333ea;
+$accent: #f59e0b;
+
+// Export as CSS variables
+:root {
+  --bg-color: #{$light-bg};
+  --text-color: #{$light-text};
+  --card-bg: #{$light-card-bg};
+
+  --primary: #{$primary};
+  --secondary: #{$secondary};
+  --accent: #{$accent};
+}
+
+:root[data-theme='dark'] {
+  --bg-color: #{$dark-bg};
+  --text-color: #{$dark-text};
+  --card-bg: #{$dark-card-bg};
+
+  --primary: #{$primary};
+  --secondary: #{$secondary};
+  --accent: #{$accent};
+}

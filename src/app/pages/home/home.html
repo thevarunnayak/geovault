@@ -1,0 +1,28 @@
+
+<main class="app-container bg-main">
+  <div class="hero-section-top">
+    <div class="hero-section-content">
+      <h1>Geo Vault</h1>
+      <p>Discover capitals, cultures, and stories from around the globe.</p>
+    </div>
+  </div>
+  <div class="info-section">
+    <div class="cards card">
+      <h2>Explore the World</h2>
+      <p>Dive into a vast collection of countries and their capitals. Whether you're a geography enthusiast or just curious, Geo Vault has something for everyone.</p>
+      <button class="cta-btn-1" (click)="navigateFn('/list')">
+        Explore Countries
+      </button>
+      <img src="flags.svg" alt="flag" class="corner-img">
+    </div>
+    <div class="cards card">
+      <h2>Test Your Knowledge</h2>
+      <p>Challenge yourself with our interactive quizzes. See how well you know the world's capitals and learn new facts along the way.</p>
+      <button class="cta-btn-1" (click)="navigateFn('/quiz')">
+        Take a Quiz
+      </button>
+      <img src="quiz.svg" alt="flag" class="corner-img">
+
+    </div>
+  </div>
+</main>

@@ -1,0 +1,108 @@
+// .list-container{
+//     min-height: 100vh;
+//     width: 100%;
+//     padding: 6rem 1rem;
+//     color: white;
+//       overflow-y: auto;    // enable scrolling
+//   display: flex;
+//   flex-direction: column;
+    
+// }
+
+.list-container {
+  height: 100vh;        // full screen, not min-height
+  width: 100%;
+  padding: 6rem 1rem;
+  color: white;
+
+  overflow-y: auto;     // enable vertical scrolling
+  display: flex;
+  flex-direction: column;
+}
+
+.sort-bar {
+  margin: 1rem 0; 
+  display: flex;
+  justify-content: flex-start;
+
+  padding: 0 3rem;
+  select {
+    padding: 0.5rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+
+    &:hover {
+      border-color: #888;
+    }
+  }
+}
+
+.country-grid {
+  display: grid;
+//   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+grid-template-columns: 1fr 1fr ;
+column-gap: 64px;
+row-gap: 36px;
+  justify-content: center;
+  padding: 1rem 3rem;
+
+  .country-card {
+    display: flex;
+    align-items: center;
+    max-width: 650px;
+    padding: 12px 16px;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    // background: #fff;
+    background: #e0e0e0;
+    background: linear-gradient(120deg, rgba(224, 224, 224, 1) 0%, rgba(161, 161, 161, 1) 33%, rgba(163, 163, 163, 1) 68%, rgba(163, 163, 163, 1) 85%, rgba(117, 117, 117, 1) 100%);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .flag {
+      width: 70px;
+      height: 40px;
+      object-fit: contain;
+      margin-right: 12px;
+      border-radius: 4px;
+    }
+
+    .name {
+      flex: 1;
+      font-weight: 600;
+      font-size: 16px;
+      color: #333;
+    }
+
+    .arrow {
+      font-size: 18px;
+      color: #000000;
+    }
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+    .sort-bar {
+        padding: 0 1rem;
+    }
+  .country-grid {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+
+    .country-card {
+      max-width: 100%;
+    }
+  }
+}
+
+.continent-name{
+  padding: 1rem 3rem;
+}

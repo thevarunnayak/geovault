@@ -1,0 +1,31 @@
+<div class="details-container bg-main" (scroll)="onContainerScroll($event)">
+    <div class="details-content">
+        <div class="flag-container">
+          <img [src]="country?.flagUrl" alt="{{ country?.name }} flag" class="flag" />
+        </div>
+        <div class="info-container">
+          <h1 class="country-name">{{ country?.name }}</h1>
+          <p class="capital"><strong>Capital:</strong> {{ country?.capital }}</p>
+          <p class="population"><strong>Population:</strong> {{ country?.population }}</p>
+          <p class="continent"><strong>Continent:</strong> {{ country?.continent }}</p>
+          <p class="continent"><strong>Domain:</strong> {{ country?.domain }}</p>
+          <p class="continent"><strong>Phone Code:</strong> {{ country?.phoneCode }}</p>
+
+      </div>
+    </div>
+    <div class="seperator"></div>
+    <div class="additional-info">
+      <h2>Additional Information:</h2>
+      <p>{{country?.info}}</p>
+    </div>
+    <div class="seperator"></div>
+    <div class="facts-section">
+      <h2>Interesting Facts:</h2>
+      <ul>
+        @for (fact of country?.facts; track fact) {
+          <li class="fact-line">{{ fact }}</li>
+        }
+      </ul>
+    </div>
+</div>
+  

@@ -1,0 +1,97 @@
+.details-container{
+    min-height: 100vh;        // full screen, not min-height
+    width: 100%;
+    padding: 6rem 1rem;
+    color: white;   // enable vertical scrolling
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    flex-direction: column;
+    
+    .seperator{
+        width: 100%;
+        max-width: 900px;
+        height: 1px;
+        background-color: #e5e5e5;
+        margin: 16px 0px;
+    }
+    .facts-section{
+        width: 100%;
+        max-width: 900px;
+        margin: auto;
+
+        h2{
+            margin-bottom: 12px;
+        }
+        .fact-line{
+            margin-bottom: 8px;
+        }
+    }
+    .details-content{
+        display: flex;
+        width: 100%;
+        max-width: 900px;
+        margin: auto;
+        gap: 48px;
+
+        .flag-container{
+            width: 100%;
+            max-width: 400px;
+            max-height: 250px;
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid #e5e5e5;
+            display: flex;
+            justify-content: center;
+            background-color: #9796966a;
+            .flag{
+                height: 100%;
+                max-width: 100%;
+                object-fit: contain;
+            }
+        }
+
+        .info-container{
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 8px;
+            flex-direction: column;
+            .country-name{
+                font-size: 42px;
+                margin-bottom: 12px;
+            }
+            p{
+                font-size: 18px;
+                line-height: 1.5;
+            }
+
+        }
+    }
+
+    .additional-info{
+        width: 100%;
+        max-width: 900px;
+        margin: auto;
+
+        h2{
+            margin-bottom: 12px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .details-container {
+        padding: 3rem 1rem;
+
+        .details-content{
+            flex-direction: column;
+            gap: 24px;
+        }
+    }
+}
+
+strong{
+    margin-right: 4px;
+}
